@@ -4,7 +4,7 @@ import json
 import sys
 
 from execution_oracle import ExecutionOracle
-from test_example import get_examples
+from test_exmaples import get_examples
 
 
 def main() -> int:
